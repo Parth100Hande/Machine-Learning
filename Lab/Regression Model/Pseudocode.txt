@@ -1,0 +1,46 @@
+- Algorithm Steps
+Import libraries
+Load dataset
+Handle missing values
+Separate features and target
+Split dataset into training and testing
+Train Linear Regression model
+Predict output
+Evaluate model
+Visualize results
+
+START
+
+Import required libraries
+
+Load dataset
+
+Check missing values
+
+Select input features X
+Select target variable y
+
+Split dataset into training and testing sets
+
+Create Linear Regression model
+
+Train model using training data
+
+Predict values using testing data
+
+Calculate:
+    MAE
+    MSE
+    RMSE
+    R² Score
+
+Visualize:
+    Heatmap
+    Pairplot
+    Scatter plots
+    Prediction graph
+    Residual graph
+
+Display results
+
+END
